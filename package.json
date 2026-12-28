@@ -13,7 +13,8 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
     "build-demo": "vite build --mode demo",
     "test": "vitest",
     "test:update": "vitest -u",
